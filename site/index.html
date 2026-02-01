@@ -1,0 +1,196 @@
+<html>
+
+<head>
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Meu Quiz</title>
+</head>
+<body>
+<p>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyPS6uRByZG63s7AGgeAPyNqrgimVuC4lp-A&s"
+</p>
+    <h2>Quem descobriu o Brasil?</h2>
+    
+    <!-- Chamando a função passando 'true' para a correta e 'false' para as erradas -->
+    <button onclick="verificar(false)">Darth Vader</button>
+    <button onclick="verificar(true)">Pedro Álvares Cabral</button>
+    <button onclick="verificar(false)">Neymar</button>
+<p>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhGUvczd7EQa30f6eDO6pZkHUK279Q4FTGhw&s"
+</p>
+
+ <h2>Quem descobriu o Brasil?</h2>
+    
+    <!-- Chamando a função passando 'true' para a correta e 'false' para as erradas -->
+    <button onclick="verificar(false)">Darth Vader</button>
+    <button onclick="verificar(true)">Pedro Álvares Cabral</button>
+    <button onclick="verificar(false)">Neymar</button>
+    <!-- Onde a mensagem vai aparecer -->
+    <p id="resultado"></p>
+
+<p>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhGUvczd7EQa30f6eDO6pZkHUK279Q4FTGhw&s"
+</p>
+
+ <h2>Quem descobriu o Brasil?</h2>
+    
+    <!-- Chamando a função passando 'true' para a correta e 'false' para as erradas -->
+    <button onclick="verificar(false)">Darth Vader</button>
+    <button onclick="verificar(true)">Pedro Álvares Cabral</button>
+    <button onclick="verificar(false)">Neymar</button>
+
+<p>
+<img src="https://s2-oglobo.glbimg.com/E_GVVzh_RbLPbS6jL47hjH-7mCw=/0x0:1000x563/404x202/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2024/L/S/d1TtFcQAKc1dPMAzAojg/bugatti-chiron-sport-importado.avif"
+</p>
+
+    <script>
+        // Seu código JavaScript aqui
+        function verificar(correto) {
+          const msg = document.getElementById("resultado");
+          if (correto) {
+            msg.innerText = "Acertou! 🎉";
+            msg.style.color = "green";
+          } else {
+            msg.innerText = "Errou! Tente novamente. ❌";
+            msg.style.color = "red";
+          }
+        }
+    </script>
+
+
+
+
+
+
+
+</body>
+</html>
+
+
+ interface 
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interface Moderna</title>
+    <!-- Importando fonte moderna do Google Fonts -->
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6366f1;
+            --bg: #f8fafc;
+            --card: #ffffff;
+            --text: #1e293b;
+        }
+
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: var(--bg); 
+            color: var(--text);
+            display: flex; 
+            flex-direction: column;
+            align-items: center; 
+            padding: 40px 20px;
+            margin: 0;
+        }
+
+        .container {
+            max-width: 600px;
+            width: 100%;
+        }
+
+        /* Cartão moderno com sombra suave */
+        .glass-card {
+            background: var(--card);
+            padding: 30px;
+            border-radius: 24px;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+            margin-bottom: 24px;
+        }
+
+        video {
+            width: 100%;
+            border-radius: 16px;
+            margin-bottom: 20px;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            margin: 8px 0;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            background: white;
+            color: var(--text);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        button:hover {
+            border-color: var(--primary);
+            background: #f5f7ff;
+            transform: translateY(-2px);
+        }
+
+        /* Imagem abaixo do quiz */
+        .footer-img {
+            width: 100%;
+            border-radius: 16px;
+            margin-top: 10px;
+            filter: grayscale(20%);
+            transition: 0.3s;
+        }
+
+     
+</head>
+<body>
+
+    <div class="container">
+        <!-- Bloco do Quiz -->
+        <div class="glass-card">
+            <video controls poster="https://peach.blender.org">
+                <source src="https://archive.org" type="video/mp4">
+            </video>
+            
+            <h2 style="margin-top: 0;">Desafio Rápido</h2>
+            <p>O que você achou da qualidade do vídeo?</p>
+            
+            <button onclick="responder('Ótima!')">Ótima!</button>
+            <button onclick="responder('Poderia ser melhor')">Poderia ser melhor</button>
+            
+            <div id="feedback"></div>
+        </div>
+
+        <!-- Imagem abaixo do Quiz -->
+        <div class="container">
+            <p style="text-align: center; color: #64748b;">Powered by HTML5 & Modern CSS</p>
+            <img src="https://images.unsplash.com" 
+                 alt="Workspace" class="footer-img">
+        </div>
+    </div>
+
+    <script>
+        function responder(texto) {
+            const f = document.getElementById('feedback');
+            f.innerText = "Você selecionou: " + texto;
+            f.style.color = "#6366f1";
+        }
+    </script>
+
+</body>
+</html>
+
+
+
+
+
